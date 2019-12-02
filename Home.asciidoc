@@ -118,7 +118,8 @@ Failures:
 It couldn't detect if the email was sent. It still showed red even after the email was sent to the recipient's email.
 
 project progress- gantt
-![Gantt](https://imgur.com/a/SZx7D0Y)
+
+![Gantt](screenshots/gantt.PNG)
 
 
 cost:
