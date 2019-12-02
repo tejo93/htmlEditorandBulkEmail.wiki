@@ -5,10 +5,9 @@ Description: To develop a fully functional and user interactive online html edit
 Table of Contents: Optionally, include a table of contents in order to allow other people to quickly navigate especially long or detailed READMEs.
 
 Installation: 
-- Node.js® is a JavaScript-based environment which you can use to create web-servers and networked applications. 
-- You can also use it to perform helpful tasks on your computer such as concatenating and minifying JavaScript files and compiling Sass files into CSS.
-- NPM is a “package manager” that makes installing Node “packages” fast and easy. 
-- NPM is installed when you install Node.js®
+Node.js® is a JavaScript-based environment which you can use to create web-servers and networked applications. You can also use it to perform helpful tasks on your computer such as concatenating and minifying JavaScript files and compiling Sass files into CSS.
+NPM is a “package manager” that makes installing Node “packages” fast and easy. 
+NPM is installed when you install Node.js®
 
 Steps:
 1) Download the Windows installer from Nodejs.org. 
@@ -21,34 +20,34 @@ Test It:
 Make sure you have Node and NPM installed by running simple commands to see what version of each is installed:
 
 Test Node: 
-- To see if Node is installed, open the Windows Command Prompt, Powershell or a similar command line tool, and 
+To see if Node is installed, open the Windows Command Prompt, Powershell or a similar command line tool, and 
   type node -v. 
-- This should print the version number so you’ll see something like this v0.10.35.
+This should print the version number so you’ll see something like this v0.10.35.
 
 Test NPM:
-- To see if NPM is installed, type npm -v in Terminal. 
-- This should print the version number so you’ll see something like this 1.4.28
+To see if NPM is installed, type npm -v in Terminal. 
+This should print the version number so you’ll see something like this 1.4.28
 
 Create a test file and run it:
-- A simple way to test that node.js works is to create a simple JavaScript file: name it hello.js, and just add the code 
+ A simple way to test that node.js works is to create a simple JavaScript file: name it hello.js, and just add the code 
   console.log('Node is installed!');. 
-- To run the code simply open your command line program, navigate to the folder where you save the file and type node 
+To run the code simply open your command line program, navigate to the folder where you save the file and type node 
    hello.js. 
-- This will start Node.js and run the code in the hello.js file. 
-- You should see the output Node is installed!.
+This will start Node.js and run the code in the hello.js file. 
+You should see the output Node is installed!.
 
 Maintenance of node js:
-- You developed your shiny web application with Node.js, but the work doesn’t stop there. App maintenance can be just as 
+ You developed your shiny web application with Node.js, but the work doesn’t stop there. App maintenance can be just as 
   complicated as the coding process.
-- Problems and malfunctions can lead to discouraging clients from using your app. However, if you handle all the issues 
+Problems and malfunctions can lead to discouraging clients from using your app. However, if you handle all the issues 
   properly, there is nothing to worry about.
-- Node.js is a runtime environment that allows executing JavaScript on the server side. 
-- Node.js requires a slightly different approach and poses different challenges when it comes to maintenance. 
-- Node.js is a great fit for many solutions, but as any other technology, it may cause problems if it isn’t maintained 
+ Node.js is a runtime environment that allows executing JavaScript on the server side. 
+Node.js requires a slightly different approach and poses different challenges when it comes to maintenance. 
+Node.js is a great fit for many solutions, but as any other technology, it may cause problems if it isn’t maintained 
   properly. 
-- Whenever you encounter a problem, dig into the code, verify the documentation, and discuss the application with an 
+ Whenever you encounter a problem, dig into the code, verify the documentation, and discuss the application with an 
   experienced team. 
-- The vast majority of issues with Node.js applications can be detected with a code review and solved with a right 
+ The vast majority of issues with Node.js applications can be detected with a code review and solved with a right 
   approach.
 Challenges with Node.js Maintenance
 1. Extensive stack
@@ -66,14 +65,14 @@ How to Deal With Maintenance Problems:
  
 
 Usage: 
-- The sole purpose of this project is to send emails in bulk from a single sender.
-- Using the tab 'Recipients', add the email ids of all the recipients to whom you would like to send the email.
-- Once you enter the recipients, you can enter the subjects and the body of the email.
-- You can also make multiple changes to the text in the body of the email., say changing it to bold, italic or adding 
+The sole purpose of this project is to send emails in bulk from a single sender.
+Using the tab 'Recipients', add the email ids of all the recipients to whom you would like to send the email.
+ Once you enter the recipients, you can enter the subjects and the body of the email.
+ You can also make multiple changes to the text in the body of the email., say changing it to bold, italic or adding 
   bullets.
-- The links and the images can also be attached to the email.
-- In this html editor, you have an option to see the html code for the email written.
-- before you send the email, enter the security key and click on send.
-- This editor will actually help you know if the email is sent or not. A window is popped which says if email is sent 
+The links and the images can also be attached to the email.
+In this html editor, you have an option to see the html code for the email written.
+ before you send the email, enter the security key and click on send.
+This editor will actually help you know if the email is sent or not. A window is popped which says if email is sent 
   because there might be chances that the emails being junk or a typo in the email id.
 
