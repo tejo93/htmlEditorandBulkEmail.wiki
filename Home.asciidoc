@@ -2,7 +2,6 @@ Project name: HTML Editor and Bulk Email
 
 Description: To develop a fully functional and user interactive online html editor with bulk email which can broadcast a single message to multiple recipients.
 
-Table of Contents: Optionally, include a table of contents in order to allow other people to quickly navigate especially long or detailed READMEs.
 
 Installation: 
 Node.js® is a JavaScript-based environment which you can use to create web-servers and networked applications. You can also use it to perform helpful tasks on your computer such as concatenating and minifying JavaScript files and compiling Sass files into CSS.
@@ -79,48 +78,16 @@ Usage:
 
 
 architectural design:
+
 We used Early design model as this is a new requirement and we don’t have any previous experience to reuse an existing model. We are not using DB programming so we are not using Application model. We have no experience on architecture design so we are not using post architecture model.
 prototype:
 
 scenarios:
 
-
-Use-Case Reports
-User:
-Name of Use Case – User of the application.
-Description – the recipients receive the email sent by the user.
-Pre Condition –
-The user must have a password(secret key) to send the email through the application.
-Normal Flow of Events – 
-	User enters recipient’s email addresses.
-	An email is written by user of the application.	
-	Validate the secret key.
-	Convert text and image to HTML.
-	Send email one by one. Record success/failure.
-	The recipient receives the email.
-
-Use-Case Model Survey
-
-User: - is responsible for dealing with all the proceedings of the project.
-a.	List of Recipients: - The user inputs all the address of the recipients for the email to be sent. 
-b.	Sender’s address: - The user mentions the address in the “from” block. This can only be one address.
-c.	Write content: - The user writes the body of the email positing the information to be reached to the recipients.
-d.	Write subject: - The user mentions the subject of the email, which is a brief description of the body of the email for a crisp understanding of the recipients the email is all about.
-e.	Upload an image: - If the user would like to add an image, he can do it through a button to add the attachment(picture) in the email. 
-f.	Edit font/style: - User can make changes to the text and the alignment of the text with the use of the alignment buttons, font options and text size options available in the same page.
-g.	Secret key: User inputs the secret key in order to authenticate himself for sending the email.
-h.	Submit: This button is used by the user to send the email to the recipients.
-
-
 Test cases
 
 Failures:
 It couldn't detect if the email was sent. It still showed red even after the email was sent to the recipient's email.
-
-project progress- gantt
-
-![Gantt](screenshots/gantt.PNG)
-
 
 cost:
 We are 2 person team, and per day we invested 2 hours per person on average. Overall we have 90 hours per person cost estimated.
