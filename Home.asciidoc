@@ -77,10 +77,12 @@ Usage:
 	The recipients receive the email.
 
 
-Process documentation:
-architectural design,
- prototype 
-scenarios, 
+
+architectural design:
+We used Early design model as this is a new requirement and we don’t have any previous experience to reuse an existing model. We are not using DB programming so we are not using Application model. We have no experience on architecture design so we are not using post architecture model.
+prototype:
+
+scenarios:
 
 
 Use-Case Reports
@@ -118,5 +120,5 @@ It couldn't detect if the email was sent. It still showed red even after the ema
 project progress- gantt
 
 
-cost
-person hour cost
+cost:
+We are 2 person team, and per day we invested 2 hours per person on average. Overall we have 90 hours per person cost estimated.
